@@ -1,2 +1,8 @@
-# 8051_Embedded-C
-The basic level of Hands-on experience with 8051Microcontroller, Programming using Embedded C and Keil 5
+This repository contains my practical programs and learning exercises in Embedded C programming .
+
+Program: Three LED Sequentially Blinking
+
+Technologies Used 
+  1.Embedded C
+  2.8051 Microcontroller
+  3.Keil Software
